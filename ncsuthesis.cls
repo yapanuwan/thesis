@@ -123,8 +123,8 @@
 %%---------------------------  Content Options -------------------------------%%
 %% -------------------------------------------------------------------------- %%
 %% Author name
-\newcommand{\ncsu@authorfirstmiddle}{First Middle}
-\newcommand{\ncsu@authorlast}{Last}
+\newcommand{\ncsu@authorfirstmiddle}{Nuwan Subhashana}
+\newcommand{\ncsu@authorlast}{Yapa}
 
 %% Command to test for period after middle name
 \newboolean{@ncsu@needsperiod}

@@ -18,6 +18,8 @@
 %\usepackage{fancyhdr}  % creates headers
 %\pagestyle{fancy}
 
+\usepackage{environ}
+\usepackage{suffix}
 
 %Citations should be of the form ``author year''  not ``author, year''
 \bibpunct{(}{)}{;}{a}{}{,} % changes apalike bst into AMS format
@@ -112,18 +114,8 @@
 
 %% While your here make sure to change the PDF characteristics in optional.tex!!!
 
-%%----------------------------------------------------------------------------%%
-%%---------------------------- Personal Macros -------------------------------%%
-%%----------------------------------------------------------------------------%%
-
-%% A central location to add your favorite macros.
-
-%% A few examples to get you started.
-\newcommand{\uv}[1]{\ensuremath{\mathbf{\hat{#1}}}}
-\newcommand{\bo}{\ensuremath{\mathbf{\Omega}}}
-\newcommand{\eref}[1]{Eq.~\ref{#1}}
-\newcommand{\fref}[1]{Fig.~\ref{#1}}
-\newcommand{\tref}[1]{Table~\ref{#1}}
+%% Personal Macros
+\input{macros}
 
 %%---------------------------------------------------------------------------%%
 \begin{document}
